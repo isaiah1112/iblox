@@ -15,7 +15,7 @@ docutils==0.23.1 ; python_full_version < '3.11'
     # via sphinx
 docutils==0.23 ; python_full_version >= '3.11'
     # via sphinx
-idna==3.21
+idna==3.22
     # via requests
 imagesize==2.0.1
     # via sphinx
